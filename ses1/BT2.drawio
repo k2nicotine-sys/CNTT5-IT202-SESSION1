@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Trang-1" id="eECXO9DrikpJMVwsXrf_">
+    <mxGraphModel dx="1201" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nkTHzKGOs08YHrewckD5-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="NAME" vertex="1">
+          <mxGeometry height="70" width="100" x="160" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="BIO" vertex="1">
+          <mxGeometry height="70" width="100" x="260" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="BRITHDAY" vertex="1">
+          <mxGeometry height="70" width="100" x="80" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-9" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-11" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nkTHzKGOs08YHrewckD5-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-14" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="nkTHzKGOs08YHrewckD5-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AUTHORS" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-10" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.41;entryY=0.024;entryDx=0;entryDy=0;entryPerimeter=0;" target="nkTHzKGOs08YHrewckD5-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-17" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="nkTHzKGOs08YHrewckD5-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-18" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="nkTHzKGOs08YHrewckD5-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="THUỘC" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="n" vertex="1">
+          <mxGeometry height="30" width="60" x="300" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="BOOK" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="n" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="TIITLE&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="90" x="650" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="ID&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="90" x="650" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-22" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.707;entryY=0.913;entryDx=0;entryDy=0;entryPerimeter=0;" target="nkTHzKGOs08YHrewckD5-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-23" edge="1" parent="1" source="nkTHzKGOs08YHrewckD5-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.611;entryY=0.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="nkTHzKGOs08YHrewckD5-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nkTHzKGOs08YHrewckD5-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Việc coi &lt;span data-start=&quot;9&quot; data-end=&quot;44&quot; style=&quot;&quot;&gt;AUTHORS là thuộc tính của BOOKS&lt;/span&gt;&amp;nbsp;khiến thông tin tác giả bị lặp lại ở nhiều bản ghi sách, gây dư thừa dữ liệu, khó cập nhật và không thể mở rộng hay truy vấn độc lập theo yêu cầu nghiệp v&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="550" x="130" y="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="b3RlJe0wCZtRzqehMiiE" name="Trang-2">
+    <mxGraphModel dx="1201" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-8" edge="1" parent="1" source="glwe0aXmkxpKlhPKr7QL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-9" edge="1" parent="1" source="glwe0aXmkxpKlhPKr7QL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="rtQC9xvqSK9rWqYEVfJk-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-10" edge="1" parent="1" source="glwe0aXmkxpKlhPKr7QL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rtQC9xvqSK9rWqYEVfJk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-11" edge="1" parent="1" source="glwe0aXmkxpKlhPKr7QL-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="rtQC9xvqSK9rWqYEVfJk-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="glwe0aXmkxpKlhPKr7QL-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="STUDENTS" vertex="1">
+          <mxGeometry height="70" width="136" x="346" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="ID" vertex="1">
+          <mxGeometry height="80" width="120" x="180" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="bỉthday" vertex="1">
+          <mxGeometry height="80" width="120" x="180" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="class" vertex="1">
+          <mxGeometry height="80" width="120" x="540" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="fullname" vertex="1">
+          <mxGeometry height="80" width="120" x="540" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="rtQC9xvqSK9rWqYEVfJk-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Việc chỉ dùng &lt;span data-start=&quot;42&quot; data-end=&quot;54&quot;&gt;Fullname&lt;/span&gt; làm định danh sẽ phá vỡ tính toàn vẹn giữ liệu&amp;nbsp;vì &lt;span data-start=&quot;108&quot; data-end=&quot;138&quot; style=&quot;&quot;&gt;tên không phải là duy nhất&lt;/span&gt;, dẫn đến hệ thống không thể phân biệt các sinh viên trùng tên và gây nhầm lẫn khi mượn/trả sách." vertex="1">
+          <mxGeometry height="70" width="420" x="204" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Aus1HL9VDfhq1eFAT0gu-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Them id để ddinhj danh duy nhất mỗi sinh viên" vertex="1">
+          <mxGeometry height="30" width="180" x="150" y="180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
